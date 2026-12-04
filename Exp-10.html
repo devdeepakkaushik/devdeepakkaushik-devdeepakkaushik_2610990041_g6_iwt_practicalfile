@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Accessible College Webpage practical for Introduction to Web Technologies">
+<title>Exp-10 | Accessible College Webpage</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:32px;background:#f4f6f8;color:#20242a;font:16px/1.6 Arial,sans-serif}
+main{max-width:960px;margin:auto;background:white;padding:28px;border-radius:12px;box-shadow:0 4px 18px #00000012}
+h1{color:#183b65}h2{margin-top:28px;color:#315b86}pre{overflow:auto;padding:18px;background:#101827;color:#e6edf3;border-radius:8px;white-space:pre-wrap}
+.demo{padding:20px;border:1px solid #d5dce5;border-radius:8px;background:#fbfcfe}
+small{color:#667085}@media(max-width:600px){body{padding:12px}main{padding:18px}}
+</style>
+</head>
+<body>
+<main>
+<small>26CSE0106 · Introduction to Web Technologies</small>
+<h1>Experiment 10: Accessible College Webpage</h1>
+<h2>Aim</h2><p>Improve accessibility with semantic elements, labels, alternative text, keyboard navigation and clear focus states.</p>
+<h2>Requirements</h2><p>Computer with a modern web browser and a text editor (Visual Studio Code or Notepad++).</p>
+<h2>Theory / Procedure</h2><p>Improve accessibility with semantic elements, labels, alternative text, keyboard navigation and clear focus states. Save the following example as an HTML file and open it in a browser.</p>
+<h2>Code / Demonstration</h2>
+<pre><code>&lt;a href="#content"&gt;Skip to content&lt;/a&gt;&lt;header&gt;&lt;h1&gt;Accessible Student Page&lt;/h1&gt;&lt;/header&gt;&lt;nav aria-label="Main navigation"&gt;&lt;a href="#content"&gt;Home&lt;/a&gt;&lt;/nav&gt;&lt;main id="content"&gt;&lt;img src="campus.jpg" alt="Main university campus building"&gt;&lt;form&gt;&lt;label for="email"&gt;Email address&lt;/label&gt;&lt;input id="email" type="email" required&gt;&lt;button type="submit"&gt;Subscribe&lt;/button&gt;&lt;/form&gt;&lt;/main&gt;</code></pre><h2>Expected Output</h2><div class="demo"><a href="#content">Skip to content</a><header><h1>Accessible Student Page</h1></header><nav aria-label="Main navigation"><a href="#content">Home</a></nav><main id="content"><img src="campus.jpg" alt="Main university campus building"><form><label for="email">Email address</label><input id="email" type="email" required><button type="submit">Subscribe</button></form></main></div>
+<h2>Conclusion</h2><p>Thus, the experiment on accessible college webpage was completed and its result was observed.</p>
+</main>
+</body>
+</html>
