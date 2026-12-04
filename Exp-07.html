@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="HTML5 Form Validation practical for Introduction to Web Technologies">
+<title>Exp-07 | HTML5 Form Validation</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:32px;background:#f4f6f8;color:#20242a;font:16px/1.6 Arial,sans-serif}
+main{max-width:960px;margin:auto;background:white;padding:28px;border-radius:12px;box-shadow:0 4px 18px #00000012}
+h1{color:#183b65}h2{margin-top:28px;color:#315b86}pre{overflow:auto;padding:18px;background:#101827;color:#e6edf3;border-radius:8px;white-space:pre-wrap}
+.demo{padding:20px;border:1px solid #d5dce5;border-radius:8px;background:#fbfcfe}
+small{color:#667085}@media(max-width:600px){body{padding:12px}main{padding:18px}}
+</style>
+</head>
+<body>
+<main>
+<small>26CSE0106 · Introduction to Web Technologies</small>
+<h1>Experiment 07: HTML5 Form Validation</h1>
+<h2>Aim</h2><p>Enhance a registration form using required, pattern, min, max, minlength, maxlength and email validation.</p>
+<h2>Requirements</h2><p>Computer with a modern web browser and a text editor (Visual Studio Code or Notepad++).</p>
+<h2>Theory / Procedure</h2><p>Enhance a registration form using required, pattern, min, max, minlength, maxlength and email validation. Save the following example as an HTML file and open it in a browser.</p>
+<h2>Code / Demonstration</h2>
+<pre><code>&lt;form&gt;&lt;label&gt;Username &lt;input required minlength="4" maxlength="15"&gt;&lt;/label&gt;&lt;br&gt;&lt;label&gt;Email &lt;input type="email" required&gt;&lt;/label&gt;&lt;br&gt;&lt;label&gt;Age &lt;input type="number" min="16" max="100" required&gt;&lt;/label&gt;&lt;br&gt;&lt;label&gt;Phone &lt;input type="tel" pattern="[0-9]{10}" title="Enter 10 digits" required&gt;&lt;/label&gt;&lt;br&gt;&lt;button&gt;Submit&lt;/button&gt;&lt;/form&gt;</code></pre><h2>Expected Output</h2><div class="demo"><form><label>Username <input required minlength="4" maxlength="15"></label><br><label>Email <input type="email" required></label><br><label>Age <input type="number" min="16" max="100" required></label><br><label>Phone <input type="tel" pattern="[0-9]{10}" title="Enter 10 digits" required></label><br><button>Submit</button></form></div>
+<h2>Conclusion</h2><p>Thus, the experiment on html5 form validation was completed and its result was observed.</p>
+</main>
+</body>
+</html>
